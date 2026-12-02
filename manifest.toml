@@ -7,7 +7,7 @@ name = "Tandoor"
 description.en = "Manage and share recipes, plan meals, build shopping lists"
 description.fr = "Gérez et partagez des recettes, planifiez des repas, créez des listes de courses"
 
-version = "2.7.8~ynh1"
+version = "2.7.9~ynh1"
 
 maintainers = ["Navan Chauhan"]
 
@@ -43,19 +43,19 @@ ram.runtime = "1500M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/TandoorRecipes/recipes/archive/refs/tags/2.7.8.tar.gz"
-    sha256 = "78361828b8df79e85451c97a55a95ffdfc45d3b8750558f83528f21e034aa5f7"
+    url = "https://github.com/TandoorRecipes/recipes/archive/refs/tags/2.7.9.tar.gz"
+    sha256 = "5d195915eba144f24db83c046f88ee155f4423300ca982c5150929ce847aff7f"
     in_subdir = true
 
     autoupdate.strategy = "latest_github_tag"
 
     [resources.sources.uv]
-    amd64.url = "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-unknown-linux-gnu.tar.gz"
-    amd64.sha256 = "bf65ac1a0af10f92c522d91ac096c7c0a39657647b155577e7836c2cbbb4526c"
-    arm64.url = "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-aarch64-unknown-linux-gnu.tar.gz"
-    arm64.sha256 = "14590f644805a6234ffe071154340669e38137f38e60aa9629690119704107d2"
-    armhf.url = "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-armv7-unknown-linux-gnueabihf.tar.gz"
-    armhf.sha256 = "ab7a68a76962f7403fe66418c4a005e0b17d822518f7fea9d3c1bd036e8f530f"
+    amd64.url = "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-x86_64-unknown-linux-gnu.tar.gz"
+    amd64.sha256 = "0bc2e0afabc7791518b20545e54bc5dec8c401b4063ce4b5060133a73210f8ee"
+    arm64.url = "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-aarch64-unknown-linux-gnu.tar.gz"
+    arm64.sha256 = "33566e9a9736a658745e843cae59e9d749c46b370ec1a96394a1bbae4cfc64bc"
+    armhf.url = "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-armv7-unknown-linux-gnueabihf.tar.gz"
+    armhf.sha256 = "3fce28697e213d9b63e8132ead143d0f739549c09b6c5933e5b752cc158f7403"
 
     in_subdir = true
 
