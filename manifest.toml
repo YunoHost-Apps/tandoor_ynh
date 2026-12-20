@@ -7,7 +7,7 @@ name = "Tandoor"
 description.en = "Manage and share recipes, plan meals, build shopping lists"
 description.fr = "Gérez et partagez des recettes, planifiez des repas, créez des listes de courses"
 
-version = "2.7.9~ynh1"
+version = "2.7.10~ynh1"
 
 maintainers = ["Navan Chauhan"]
 
@@ -43,19 +43,19 @@ ram.runtime = "1500M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/TandoorRecipes/recipes/archive/refs/tags/2.7.9.tar.gz"
-    sha256 = "5d195915eba144f24db83c046f88ee155f4423300ca982c5150929ce847aff7f"
+    url = "https://github.com/TandoorRecipes/recipes/archive/refs/tags/2.7.10.tar.gz"
+    sha256 = "2d432bbdbaf5a29fdb8af6719b65fb1ae9a0630f449d2a07686f8ac8dcf2eee5"
     in_subdir = true
 
     autoupdate.strategy = "latest_github_tag"
 
     [resources.sources.uv]
-    amd64.url = "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-x86_64-unknown-linux-gnu.tar.gz"
-    amd64.sha256 = "0bc2e0afabc7791518b20545e54bc5dec8c401b4063ce4b5060133a73210f8ee"
-    arm64.url = "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-aarch64-unknown-linux-gnu.tar.gz"
-    arm64.sha256 = "33566e9a9736a658745e843cae59e9d749c46b370ec1a96394a1bbae4cfc64bc"
-    armhf.url = "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-armv7-unknown-linux-gnueabihf.tar.gz"
-    armhf.sha256 = "3fce28697e213d9b63e8132ead143d0f739549c09b6c5933e5b752cc158f7403"
+    amd64.url = "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-gnu.tar.gz"
+    amd64.sha256 = "5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9"
+    arm64.url = "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-unknown-linux-gnu.tar.gz"
+    arm64.sha256 = "8c02faed8eca1fba99194a9ee56c4795ff78d894bb28559cc2898257d7a88fef"
+    armhf.url = "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-armv7-unknown-linux-gnueabihf.tar.gz"
+    armhf.sha256 = "56c065bfae8b4eec057c17cca41e83d8bd6838de9974646b038178de4e1dcca1"
 
     in_subdir = true
 
